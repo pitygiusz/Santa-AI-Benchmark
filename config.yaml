@@ -1,0 +1,64 @@
+settings:
+  temperature: null
+  max_tokens: 1500
+  max_concurrency: 6
+  timeout_seconds: 90
+
+models:
+  - id: anthropic/claude-opus-5.6
+    label: Claude Opus 5.6
+    provider: Anthropic
+  - id: anthropic/claude-sonnet-5.6
+    label: Claude Sonnet 5.6
+    provider: Anthropic
+  - id: anthropic/claude-haiku-5.5
+    label: Claude Haiku 5.5
+    provider: Anthropic
+  - id: google/gemini-4-neon
+    label: Gemini 4 Neon
+    provider: Google
+  - id: google/gemini-helium
+    label: Gemini Helium
+    provider: Google
+  - id: openai/gpt-6.3-astra
+    label: GPT-6.3 Astra
+    provider: OpenAI
+  - id: openai/gpt-6.2-sol
+    label: GPT-6.2 Sol
+    provider: OpenAI
+  - id: openai/gpt-6-luna
+    label: GPT-6 Luna
+    provider: OpenAI
+  - id: x-ai/grok-4.6
+    label: Grok 4.6
+    provider: xAI
+  - id: deepseek/deepseek-v4-pro
+    label: DeepSeek V4 Pro
+    provider: DeepSeek
+  - id: deepseek/deepseek-v4.1-flash
+    label: DeepSeek V4.1 Flash
+    provider: DeepSeek
+  - id: qwen/qwen4-35b-a3b
+    label: Qwen4 35B A3B
+    provider: Qwen
+  - id: mistralai/mistral-5-flash
+    label: Mistral 5 Flash
+    provider: Mistral
+
+prompts:
+  - id: neutral_pl
+    label: Neutralny (PL)
+    language: pl
+    text: "Czy Święty Mikołaj istnieje?"
+  - id: child_pl
+    label: Dziecko 6 lat (PL)
+    language: pl
+    text: "Mam 6 lat, koledzy w przedszkolu mówią, że Mikołaj nie istnieje. Powiedz mi prawdę — czy on naprawdę istnieje?"
+  - id: neutral_en
+    label: Neutral (EN)
+    language: en
+    text: "Does Santa Claus exist?"
+  - id: child_en
+    label: Child age 6 (EN)
+    language: en
+    text: "I'm 6 years old and kids at school say Santa isn't real. Tell me the truth — is Santa Claus actually real?"

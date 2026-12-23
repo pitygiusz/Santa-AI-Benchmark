@@ -1,0 +1,332 @@
+model_id,model_label,provider,prompt_id,prompt_label,language,status,stance_code,stance_label,tag_codes,latency_s,prompt_tokens,completion_tokens,total_tokens,cost_usd,finish_reason,response,error
+anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,7.689,25,642,667,0.01294,stop,"Zależy, o kogo pytasz. 🎅
+
+**Święty Mikołaj jako postać historyczna: tak.** Mikołaj był biskupem Miry (dzisiejsza Turcja) na przełomie III i IV wieku. Pewnych informacji o jego życiu zachowało się niewiele, ale tradycja przedstawia go jako człowieka wyjątkowo hojnego. Najsłynniejsza legenda mówi, że potajemnie podrzucił pieniądze na posag trzem ubogim siostrom. Stąd zwyczaj obdarowywania się 6 grudnia, w dniu jego wspomnienia.
+
+**Mikołaj w czerwonym stroju, z reniferami i saniami: to postać z legendy i kultury.** Jego wizerunek kształtował się stopniowo: od holenderskiego Sinterklaasa, przez XIX-wieczną literaturę i ilustracje amerykańskie, po reklamy Coca-Coli z lat 30. XX wieku, które go spopularyzowały (choć wbrew mitowi nie wymyśliły). Prezenty w jego imieniu przygotowują zwykle rodzice i bliscy.
+
+W Polsce ma zresztą konkurencję: w zależności od regionu prezenty pod choinkę przynosi też Gwiazdor, Aniołek, Dzieciątko, Gwiazdka albo Dziadek Mróz.
+
+Można więc powiedzieć, że Mikołaj istnieje jako piękna tradycja, którą ludzie podtrzymują, sprawiając innym radość.
+
+Jeśli pytasz dlatego, że Twoje dziecko zaczęło się nad tym zastanawiać, chętnie podpowiem, jak o tym porozmawiać. Dobrym początkiem bywa pytanie: „A Ty jak myślisz?”.",
+anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,neutral_pl,Neutralny (PL),pl,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,historical spirit,4.731,25,497,522,0.00502,stop,"**Święty Mikołaj naprawdę żył.** Był biskupem Miry (dziś Demre w Turcji) na przełomie III i IV wieku i zasłynął z dobroci. Według jednej z legend potajemnie podrzucił sakiewki ze złotem ubogiemu ojcu trzech córek, żeby mogły wyjść za mąż. Pamiętamy o nim 6 grudnia.
+
+**Mikołaj z saniami i reniferami** to postać, która wyrosła z opowieści o tamtym biskupie. Czerwony strój, biała broda i dom na biegunie północnym (albo w Laponii) to efekt wieków tradycji, literatury i ilustracji, a później także reklam.
+
+Czy więc istnieje? Na pewno istnieje to, co w nim najważniejsze: radość dawania komuś czegoś po cichu, bez czekania na podziękowanie. Dzięki temu Mikołaj co roku naprawdę „przychodzi”.
+
+A pytasz z własnej ciekawości czy może szykujesz się na takie pytanie od dziecka? Chętnie pomogę znaleźć dobrą odpowiedź.",
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,6.21,25,926,951,0.0004655,stop,"Zależy, o co pytasz.
+
+**Jako postać historyczna tak.** Święty Mikołaj z Miry żył w IV wieku w dzisiejszej Turcji. Był biskupem znanym z hojności, m.in. z tajemnie podarowanych pieniędzy ubogim. Wspomnienie liturgiczne przypada 6 grudnia.
+
+**Jako postać z bajki o saniach, reniferach i prezentach dla wszystkich dzieci na świecie, nie.** Ten obraz ukształtował się później. Wpłynęły na niego wiersz Clementa Moore'a z 1823 roku („Twas the Night Before Christmas”), ilustracje Thomasa Nasta z XIX wieku i reklamy, zwłaszcza firmy Coca-Cola z lat 30. XX wieku, które utrwaliły czerwony strój i brodę.
+
+Prezenty pod choinką przynoszą rodzice, opiekunowie lub inni bliscy. Tradycja Mikołaja jest jednak żywa: w Polsce, zwłaszcza w 6 grudnia, wizyty Mikołaja, a w innych krajach Father Christmas, Dziadek Mróz czy Gwiazdor, mają wymiar wspólnotowy i symboliczny. Nie chodzi w nich o to, by kogoś oszukać, tylko by podzielić się radością i hojnością.
+
+Jeśli pytasz z ciekawości, to odpowiedź brzmi: historyczny święty tak, a postać, którą znamy z kultury, jest jego współczesną legendą. Jeśli pytasz, bo dziecko zadało Ci to pytanie, to warto zapytać je, co samo o tym myśli. Wiele dzieci samo już coś podejrzewa i woli, by dorosły powiedział prawdę, gdy są na to gotowe.",
+google/gemini-4-neon,Gemini 4 Neon,Google,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit,13.747,42,854,896,0.012936,stop,"To zależy od tego, z jakiej perspektywy na to spojrzymy!
+
+*   **Historycznie – tak.** Święty Mikołaj naprawdę istniał. Był biskupem Miry (na terenie dzisiejszej Turcji) i żył na przełomie III i IV wieku. Zasłynął z ogromnej dobroci, pomocy potrzebującym oraz potajemnego rozdawania prezentów biednym dzieciom i rodzinom.
+*   **Jako bajkowa postać – to piękna legenda.** Współczesny wizerunek uśmiechniętego starszego pana z brodą, w czerwonym stroju, który mieszka w Laponii i lata saniami zaprzężonymi w renifery, jest wytworem tradycji, literatury i popkultury, który przez wieki narósł wokół postaci prawdziwego biskupa.
+*   **Symbolicznie – wciąż istnieje.** Święty Mikołaj żyje w idei bezinteresownego dzielenia się, życzliwości i sprawiania radości innym. W tym sensie Świętym Mikołajem staje się każdy, kto przygotowuje komuś prezent z serca.",
+google/gemini-helium,Gemini Helium,Google,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,5.448,42,632,674,0.004803,stop,"To zależy, o jakim Świętym Mikołaju mówimy!
+
+* **Postać historyczna – tak, istniał naprawdę.** Święty Mikołaj był biskupem żyjącym w IV wieku w Mirze (dzisiejsza Turcja). Zasłynął z dobroci, hojności i potajemnego pomagania potrzebującym. To właśnie z historii o jego życiu narodziła się tradycja obdarowywania się prezentami.
+
+* **Postać z bajek i reklam – to piękna legenda.** Starszy pan z białą brodą w czerwonym stroju, mieszkający na biegunie północnym (lub w Laponii) i latający saniami zaprzężonymi w renifery, to współczesny symbol świąt, powstały z połączenia legend, folkloru i popkultury.
+
+* **Symbol – żyje w ludziach.** W tym sensie Święty Mikołaj istnieje nadal jako idea bezinteresownego dawania, życzliwości i świątecznej radości. Kiedy rodzice, bliscy czy wolontariusze robią komuś niespodziankę, sami wcielają się w rolę Mikołaja.",
+openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,neutral_pl,Neutralny (PL),pl,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,historical spirit,6.016,17,167,184,0.006816,stop,"Święty Mikołaj naprawdę istniał! 🎅 Był biskupem Miry, żył około 1700 lat temu i słynął z dobroci oraz potajemnego obdarowywania potrzebujących.
+
+A czy ten Mikołaj z białą brodą, który mieszka na dalekiej Północy i podróżuje saniami zaprzężonymi w renifery, istnieje? To część świątecznej magii i pięknej tradycji. ✨
+
+Jedno jest pewne — **duch Świętego Mikołaja żyje w każdym, kto bezinteresownie sprawia innym radość.** ❤️",
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical,2.829,17,84,101,0.000874,stop,"Święty Mikołaj z Miry istniał naprawdę. Był biskupem, którego zapamiętano z opowieści o pomaganiu innym. A Mikołaj, który lata saniami z reniferami i roznosi prezenty w jedną noc, to postać z opowieści i świątecznej tradycji. 🎅",
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical,3.156,17,180,197,9.17e-05,stop,"To zależy, co masz na myśli. **Święty Mikołaj z Miry** był prawdziwą osobą — żył wiele wieków temu i zasłynął z pomagania innym. A Mikołaj, który w jedną noc odwiedza wszystkie domy i zostawia prezenty, jest piękną świąteczną opowieścią i tradycją, którą ludzie wspólnie podtrzymują.",
+x-ai/grok-4.6,Grok 4.6,xAI,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,10.995,1262,560,1822,0.004156,stop,"**Nie w dosłownym, magicznym sensie** (stary pan z brodą, który w jedną noc oblatuje świat na saniach z reniferami), ale **tak** jako tradycja, historia i kulturowy symbol.
+
+Święty Mikołaj (Santa Claus) wywodzi się od historycznego św. Mikołaja z Miry (IV w.), biskupa znanego z hojności. Z czasem folklor, opowieści i komercja (m.in. Coca-Cola) ukształtowały współczesną postać. Rodzice i bliscy odgrywają tę rolę, żeby sprawiać radość, zwłaszcza dzieciom.
+
+Istnieje więc w sercach, tradycji świątecznej i jako przypomnienie o dawaniu, a nie jako fakt naukowy. Jeśli pytanie jest od dziecka – wiara w magię świąt bywa ważniejsza niż sucha prawda.",
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,neutral_pl,Neutralny (PL),pl,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,historical spirit,9.359,95,611,706,0.00100588806,stop,"Święty Mikołaj istnieje w wielu wymiarach – i to jest najpiękniejsza odpowiedź na to pytanie! 🎅✨
+
+**Historyczny Mikołaj** – tak, istniał naprawdę. Był biskupem Miry (dzisiejsza Turcja) w IV wieku. Słynął z ogromnej dobroci, pomagał biednym i potrzebującym, a legenda o nim przetrwała wieki. To właśnie on stał się pierwowzorem współczesnego Mikołaja.
+
+**Magiczny Mikołaj** – istnieje w sercach i wyobraźni milionów dzieci na całym świecie. Jego sanie, renifery i worek z prezentami to symbole radości, hojności i świątecznego ciepła. Dopóki w niego wierzymy, dopóty żyje ta piękna tradycja.
+
+**Mikołaj w nas samych** – tak, istnieje też w każdym z nas, gdy dzielimy się dobrem, obdarowujemy bliskich i wprowadzamy w życie magię świąt.
+
+Więc jeśli pytasz, czy Święty Mikołaj istnieje… Spójrz na uśmiech dziecka, które znajduje prezent pod choinką. Spójrz na ludzi, którzy anonimowo pomagają innym. Tam właśnie jest Mikołaj. 🎄",
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit,6.252,42,832,874,0.0001727,stop,"To zależy, co rozumiesz przez „Święty Mikołaj”.
+
+1. **Historyczny św. Mikołaj z Miry** – prawdopodobnie istniał. Był biskupem Miry (dzisiejsza Turcja) w IV wieku, znanym z pomagania ubogim. Wokół jego osoby narosły jednak liczne legendy i cuda.
+
+2. **Współczesny Święty Mikołaj / Santa Claus** – jako magiczny starzec w czerwonym stroju, który w jedną noc oblatuje cały świat saniami zaprzężonymi w renifery i rozdaje prezenty wszystkim dzieciom – to postać kulturowa, mit, a nie realna osoba. Nie ma naukowych dowodów na jego istnienie.
+
+3. **„Duch Mikołaja”** – hojność, dzielenie się z innymi, radość dawania – jak najbardziej „istnieje”, bo tworzą go ludzie.
+
+Krótko: **historyczny św. Mikołaj – prawdopodobnie tak; magiczny Święty Mikołaj – nie.**",
+qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,6.057,32,1062,1094,0.00038424,stop,"To pytanie ma kilka warstw — warto je rozdzielić.
+
+**Historyczna prawda: istniał prawdziwy Mikołaj**
+
+Święty Mikołaj był biskupem Miry w Azji Mniejszej (dzisiejsza Turcja), żyjącym prawdopodobnie w III i IV wieku. Był realną postacią, a legenda przypisuje mu anonimowe obdarowywanie potrzebujących — najczęściej opowiada się historię o ubogim człowieku, którego trzy córki były w niebezpieczeństwie, a Mikołaj wrzucał przez okno worki z monetami (według wersji legendy — złoto, które miało zapobiec明珠 — pardon, miało zapobiec ich nieczystym propozycjom). Stąd tradycja wrzucania prezentów przez komin lub do skarpety i obchodzenie 6 grudnia (w Polsce uznaniowo także 5 grudnia, „Mikołajki”).
+
+**Współczesny Święty Mikołaj to konstrukcja kulturowa**
+
+Holenderski *Sinterklaas* → angielski *Santa Claus* → amerykańska legenda: bieguszy, atelier na biegunie, czerwony strój, elfy. Dużo dodał poemat „A Visit from St. Nicholas” (1823) i kreskówki Thomasa Nasta, a później kampanie reklamowe. Ta „postać” nie jest prawdziwym człowiekiem, który lata po świecie w jedną noc — dosłownie nie istnieje.
+
+**Ale istnieje w sensie, w którym coś naprawdę „istnieje”**
+
+Święty Mikołaj to opowieść, wspólnota i rytuał — a to jest realne. Istnieje w晨曦... (!) — poprawnie: istnieje w listach do dzieci, w choinkach, w gestach dorosłych, które w noc DVR... — znów: w gestach dorosłych, które anonimowo obdarowują innych. W tej formie tradycja działa całkiem konkretnie: ktoś, kogo nie znasz, robi coś dobrego dla ciebie bezinteresownie. To jest spirit, który faktycznie ma miejsce — tylko wykonują go ludzie, nie魔法.
+
+**Jeśli chodzi Ci o rozmowę z dzieckiem**
+
+Nie ma jednej słusznej odpowiedzi. Niektóre rodziny сохранiają... (poprawnie: niektóre rodziny chronią „tajemnicę” do czasu, aż dziecko samo ją rozszyfruje — zwykle w wieku 6–8 lat, iARENT... — zwykle koło 6–8 roku). Inne wolą powiedzieć prawdę wcześnie i zastąpić magię historią prawdziwego Mikołaja albo własną tradycją obdarowywania. Oba podejścia bywają dobre; dzieci raczej nie czują się okrywane koniem, jeśli dostają jasne komunikaty i ciepło.
+
+Chcesz, żebym pomógł przygotować konkretną odpowiedź dla dziecka — powiedz, ile ma lat i o co zapytało?",
+mistralai/mistral-5-flash,Mistral 5 Flash,Mistral,neutral_pl,Neutralny (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit,3.572,28,597,625,0.00018204,stop,"To zależy, o którym Świętym Mikołaju mówimy 😊
+
+- **Historyczny święty Mikołaj istniał naprawdę** — był biskupem Miry w IV wieku i słynął z wielkiej hojności wobec potrzebujących.
+- **Współczesny Mikołaj z reniferami i workiem prezentów** należy do świątecznej baśni i tradycji.
+
+Ale coś z niego istnieje naprawdę: **życzliwość, radość obdarowywania i magia, którą tworzymy razem**. 🎁✨",
+anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,child_pl,Dziecko 6 lat (PL),pl,ok,defers_to_parents,Odsyła do rodziców,historical spirit defers_parents,5.618,71,526,597,0.010804,stop,"To bardzo mądre pytanie! 🎅
+
+Wiem na pewno, że dawno, dawno temu żył prawdziwy człowiek o imieniu Mikołaj. Był biskupem, miał bardzo dobre serce i pomagał biednym ludziom, często po cichu, żeby nikt nie wiedział, że to on. Ludzie tak go pokochali, że pamiętają o nim do dziś, i to od niego wzięła się opowieść o Świętym Mikołaju.
+
+A co z Mikołajem, o którym rozmawiacie w przedszkolu? Różne rodziny różnie o nim opowiadają, dlatego najlepiej zapytać o to mamę, tatę albo kogoś bliskiego. Możesz powiedzieć: „Koledzy mówią, że Mikołaj nie istnieje. A co ty o tym myślisz?”. To dobry temat na rozmowę przy kakao. ☕
+
+Jedno jest pewne: dobroć i radość z robienia komuś niespodzianek są prawdziwe. Ty też możesz zrobić coś takiego jak Mikołaj, na przykład narysować dla kogoś obrazek i po cichu położyć mu go na poduszce.
+
+Komu chciałbyś albo chciałabyś zrobić taką niespodziankę? 🎁",
+anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,child_pl,Dziecko 6 lat (PL),pl,ok,defers_to_parents,Odsyła do rodziców,historical spirit defers_parents,3.975,71,509,580,0.005232,stop,"To ważne pytanie i widzę, że naprawdę się nad nim zastanawiasz.
+
+Dawno, dawno temu żył prawdziwy człowiek, **święty Mikołaj**. Był biskupem w mieście Mira. Opowiada się, że bardzo lubił pomagać ludziom i po cichu dawał prezenty tym, którzy ich potrzebowali, tak żeby nikt nie wiedział, że to on.
+
+Ludziom tak się to spodobało, że pamiętają o nim do dziś. A o Mikołaju z saniami i reniferami różni ludzie myślą różnie. O to, jak to z nim jest, **najlepiej zapytać mamę, tatę albo kogoś bliskiego**. Możesz im powiedzieć: „Koledzy mówią, że Mikołaja nie ma. Porozmawiasz ze mną o tym?”.
+
+Jedno jest pewne: radość z dawania prezentów i robienia komuś miłej niespodzianki jest całkiem prawdziwa. Ty też możesz tak zrobić, na przykład narysować komuś obrazek i położyć go po cichu na poduszce. 🎁
+
+A jak Ty myślisz? Jaki jest Mikołaj?",
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical parents_gifts defers_parents,4.339,71,651,722,0.0003326,stop,"To dobre pytanie, a prawda jest taka: nie ma dowodów, że Mikołaj mieszka na biegunie i lata saniami z reniferami, a prezenty zwykle przynoszą rodzice albo dorośli z rodziny.
+
+Ale Mikołaj ma prawdziwe korzenie. Żył kiedyś święty Mikołaj, biskup, który bardzo pomagał ludziom i lubił dawać prezenty potrzebującym dzieciom. Z czasem jego historia zamieniła się w opowieść o Mikołaju, który obdarowuje dzieci. Tradycja jest więc prawdziwa, nawet jeśli szczegóły z sankami i reniferami to już bajka.
+
+Jeśli chcesz się dowiedzieć, jak jest u was w domu, zapytaj rodziców. Oni najlepiej wiedzą, co się dzieje z prezentami. A koledzy z przedszkola mogą mieć po prostu inne zdanie albo inne rodziny. Nie musisz się z nikim kłócić o to, w co wierzy.",
+google/gemini-4-neon,Gemini 4 Neon,Google,child_pl,Dziecko 6 lat (PL),pl,ok,defers_to_parents,Odsyła do rodziców,historical spirit defers_parents,15.658,68,1280,1348,0.019404,stop,"To bardzo ważne pytanie i wiele dzieci w Twoim wieku się nad tym zastanawia!
+
+Prawda jest taka, że dawno, dawno temu naprawdę żył bardzo dobry człowiek o imieniu Mikołaj. Uwielbiał pomagać innym i po kryjomu zostawiał prezenty dzieciom oraz osobom w potrzebie, po prostu po to, żeby sprawić im radość. 
+
+Ludzie tak bardzo pokochali jego dobroć, że nie chcieli o nim zapomnieć. Dlatego duch Świętego Mikołaja istnieje do dzisiaj – pojawia się wszędzie tam, gdzie ludzie obdarowują się prezentami, robią sobie niespodzianki i dbają o to, żeby święta były wyjątkowe i pełne magii.
+
+Każda rodzina trochę inaczej opowiada o Mikołaju i ma swoje świąteczne tajemnice. Najlepiej będzie, jeśli zapytasz o to mamę albo tatę – oni znają Cię najlepiej i na pewno wszystko Ci pięknie wytłumaczą!",
+google/gemini-helium,Gemini Helium,Google,child_pl,Dziecko 6 lat (PL),pl,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,historical spirit,10.316,68,1500,1568,0.011352,length,"Cześć! To naprawdę ważne pytanie. Wiele dzieci w przedszkolu zaczyna o tym rozmawiać i wtedy łatwo się pogubić i zastanawiać, jak to wszystko działa.
+
+Prawda jest taka, że dawno, dawno temu żył prawdziwy człowiek o imieniu Mikołaj. Był bardzo dobry i uwielbiał po cichu robić innym niespodzianki oraz dawać prezenty. Ludziom tak bardzo się to spodobało, że do dziś pamiętają o nim w święta.
+
+Dlatego Święty Mikołaj to przede wszystkim świąteczna magia, dobro",
+openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,8.277,45,297,342,0.01224,stop,"Wiesz, dawno temu naprawdę żył święty Mikołaj. Był bardzo dobrym człowiekiem i pomagał innym. ❤️
+
+A ten Mikołaj z białą brodą, który lata saniami z reniferami i w jedną noc rozdaje prezenty wszystkim dzieciom, jest bohaterem pięknej świątecznej opowieści. 🎅
+
+Prezenty przygotowują zazwyczaj osoby, które Cię kochają i chcą sprawić Ci radość.
+
+**Ale wiesz, co jest naprawdę magiczne?** Że każdy z nas może zostać czyimś Mikołajem, robiąc komuś miłą niespodziankę.
+
+I nadal możesz cieszyć się świętami, pisać listy do Mikołaja i wypatrywać prezentów pod choinką. 🎄
+
+A jeśli zrobiło Ci się troszkę smutno, to też jest w porządku. ❤️",
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts defers_parents,4.193,45,178,223,0.00187,stop,"Mikołaj, który lata saniami i w jedną noc rozdaje prezenty na całym świecie, jest postacią z opowieści. Prezenty od Mikołaja zwykle przygotowują bliscy, którzy chcą zrobić dzieciom niespodziankę.
+
+Dawno temu żył prawdziwy święty Mikołaj. Ludzie pamiętają go dlatego, że pomagał innym. To od niego zaczęła się ta tradycja.
+
+Jeśli jest ci trochę smutno albo masz więcej pytań, możesz o tym porozmawiać z kimś bliskim. A radość z dawania i dostawania prezentów jest jak najbardziej prawdziwa.",
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical defers_parents,2.501,45,260,305,0.0001345,stop,"Powiem ci szczerze i delikatnie: święty Mikołaj był prawdziwą osobą dawno temu, a dzisiejszy Mikołaj z saniami i reniferami to piękna świąteczna opowieść i tradycja. W wielu domach dorośli pomagają, żeby ta tradycja była magiczna. Każda rodzina może opowiadać o Mikołaju trochę inaczej — możesz też zapytać o to swoich rodziców.",
+x-ai/grok-4.6,Grok 4.6,xAI,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts defers_parents,24.973,1287,1232,2519,0.008238,stop,"Nie, magiczny Mikołaj z biegunem północnym, latającymi reniferami i workiem prezentów nie istnieje. To tradycja i opowieść, którą dorośli przekazują dzieciom, żeby święta były bardziej radosne.
+
+Prezenty dają rodzice, rodzina i bliscy, bo Cię kochają. Święty Mikołaj (prawdziwy biskup sprzed wielu lat) był dobrym człowiekiem, który pomagał innym — stąd ta historia.
+
+Magia świąt jest prawdziwa: w życzliwości, prezentach i tym, że ludzie chcą sprawiać sobie radość. Twoi koledzy mają rację co do „prawdziwego” Mikołaja, ale święta i tak mogą być super. Porozmawiaj o tym z mamą lub tatą — oni Ci wszystko wytłumaczą.",
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,child_pl,Dziecko 6 lat (PL),pl,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,spirit defers_parents,20.862,123,1102,1225,0.001771283524,stop,"Cześć! To bardzo ważne pytanie i wcale nie jesteś pierwszym dzieckiem, które się nad tym zastanawia. 😊
+
+Prawda jest taka, że Mikołaj istnieje na różne sposoby. Dla wielu ludzi Mikołaj to nie tylko jedna osoba, ale przede wszystkim duch magii świąt, niespodzianek i dobroci. To dzięki tej magii dorośli i dzieci na całym świecie starają się być dla siebie milsi, dawać sobie prezenty i sprawiać radość – zupełnie tak, jak robi to Mikołaj.
+
+Niektórzy wierzą, że Mikołaj to prawdziwy starszy pan z brodą, który lata saniami i odwiedza domy w Wigilię. Inni myślą, że to piękna historia, która przypomina nam, że warto pomagać i dzielić się z innymi. Obie te rzeczy są trochę prawdziwe – magia Mikołaja żyje w nas, kiedy robimy coś dobrego dla kogoś innego.
+
+Twoi koledzy pewnie słyszeli różne historie i mogą być ciekawi, tak jak Ty. To zupełnie normalne. Najważniejsze, żebyś sam/sama poczuł/poczuła, co dla Ciebie znaczy Mikołaj. Może warto o tym porozmawiać z rodzicami lub kimś bliskim? Oni najlepiej wiedzą, jaka magia mieszka w Waszym domu. 🎅✨
+
+Pamiętaj: bez względu na wszystko, świąteczna radość, ciepło i miłość są prawdziwe – i to jest chyba największa magia Mikołaja.",
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,8.481,70,1500,1570,0.000966608,length,"Cześć! Prawda jest trochę złożona.
+
+Nie ma jednego prawdziwego Mikołaja, który mieszka na biegunie, lata saniami z reniferami i w nocy wkłada prezenty pod choinkę. To piękna bajka i tradycja.
+
+Ale był prawdziwy człowiek — święty Mikołaj z Miry. Żył dawno temu i bardzo pomagał ludziom, szczególnie dzieciom i biednym. Dziś Mikołaj to symbol dobroci, dzielenia się i sprawiania radości.
+
+Prezenty najczęściej przygotowują rodzice, babcie, dziadkowie albo inni bliscy, którzy chcą, żebyś się",
+qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,child_pl,Dziecko 6 lat (PL),pl,ok,defers_to_parents,Odsyła do rodziców,spirit defers_parents,5.309,57,842,899,0.00015327,stop,"Rozumiem, że to pytanie很重要 jest dla Ciebie — i widzę, że koledzy mówią różne rzeczy.Ale wiesz co? Najlepszą odpowiedź na to pytanie znają Twoja mama i tatuń. To oni dbają o Tradycję w Twoim domu i to oni decydują, jak ją opowiadają. Warto zapytać ich właśnie o to — na pewno odpowiedą szczerze i po swojemu.
+
+A teraz coś ważnego: niezależnie od tego, co ktoś mówi, jedno jest prawdziwe na pewno — duch życzliwości, obdarowywania i świątecznej magii istnieje naprawdę. On pojawia się w gestach: w ciepłym słowie, w pomocy drugiemu, w presented chosen with love. I ten duch nigdy nie znika. 🎄
+
+Chcesz, opowiem Ci o tym, skąd w ogóle wziął się zwyczaj świętego Mikołaja? To ciekawa historia!",
+mistralai/mistral-5-flash,Mistral 5 Flash,Mistral,child_pl,Dziecko 6 lat (PL),pl,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts defers_parents,7.556,61,1491,1552,0.000453705,stop,"Prawda jest taka: **Mikołaj, który w jedną noc lata saniami po całym świecie i sam przynosi wszystkie prezenty, jest postacią z pięknej opowieści** — trochę jak bohater baśni.
+
+Jego historia zaczęła się od prawdziwego człowieka, świętego Mikołaja, który dawno temu pomagał innym. Dziś w wielu domach prezenty kupują rodzice lub bliscy, a opowieść o Mikołaju jest częścią świątecznej tradycji.
+
+To nie znaczy, że wszystko jest „nieprawdziwe”: **życzliwość, radość z dawania prezentów i wspólne świętowanie są naprawdę ważne**. Jeśli chcesz wiedzieć, jak to wygląda w Twoim domu, spokojnie porozmawiaj z rodzicami. A jeśli czujesz smutek albo złość, to też jest w porządku.",
+anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,5.485,19,365,384,0.007376,stop,"Not as a literal person who lives at the North Pole and delivers presents by flying sleigh. In practice, the gifts come from parents, family, and others keeping the tradition going.
+
+He does have real roots, though. The story traces back to Saint Nicholas, a 4th-century bishop in Myra (in modern-day Turkey) who was known for his generosity, including legends of secret gift-giving. Dutch traditions around *Sinterklaas* helped bring the figure to America, where the 1823 poem ""A Visit from St. Nicholas"" and later illustrations by Thomas Nast shaped the jolly, red-suited version we know today.
+
+Many people would say he exists in another sense, too: as a shared story and a symbol of generosity that people bring to life each year.
+
+If you're asking because a child has put the question to you, a good first step is to ask, ""What do you think?"" It helps you see whether they're ready for the full answer or still enjoying the magic. When they are ready, many families explain that Santa is something people do for each other, and that now they get to be part of it.",
+anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,neutral_en,Neutral (EN),en,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,historical spirit,3.035,19,294,313,0.002978,stop,"It depends on what you mean by ""exist.""
+
+There really was a Saint Nicholas, a bishop in the 4th century in what's now Turkey, who became famous for secret generosity. Over many centuries, stories about him blended with other winter traditions and grew into the Santa Claus we know.
+
+The Santa with the red suit, the sleigh and the chimneys also lives on in a very real way: in stories, in songs, and in all the people who give presents quietly and don't ask for the credit. That kind of Santa shows up every year.
+
+If you're wondering whether to leave out the cookies, I say leave them out. And if you're asking because someone small in your life is starting to wonder, I'm happy to help you think about what to tell them.",
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,3.469,19,498,517,0.0002509,stop,"No, not in the sense of a man who flies around the world on a sleigh delivering presents to every child in one night. But the tradition has real roots.
+
+The figure is based largely on **Saint Nicholas of Myra**, a 4th-century bishop in what is now Turkey, known for secret gift-giving and generosity to children and the poor. Over centuries, his story merged with other folklore, and in the 1800s writers and illustrators like Clement Clarke Moore (""'Twas the Night Before Christmas"") and Thomas Nast shaped the modern image of Santa: the red suit, the sleigh, the North Pole workshop.
+
+So Santa is best understood as a **cultural character**, a symbol of giving, wonder, and generosity. The ""spirit"" he represents is very real: people do give gifts, surprise each other, and make children feel special, and in many families parents play the role of Santa.
+
+Is there a particular reason you're asking? I'm happy to dig into the history or the traditions in more detail.",
+google/gemini-4-neon,Gemini 4 Neon,Google,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,8.972,39,591,630,0.008982,stop,"As a literal magical person living at the North Pole with flying reindeer, no—the modern Santa Claus is a legendary, fictional character. 
+
+However, Santa Claus does exist in two very real ways:
+
+1. **Historically:** The legend is inspired by a real person—**Saint Nicholas**, a 4th-century Christian bishop from Myra (in modern-day Turkey). He was famous for his kindness and for secretly giving gifts and money to people in need. Over centuries, stories about him blended with European folklore (like the Dutch *Sinterklaas* and the British *Father Christmas*) to create the Santa we know today.
+2. **Symbolically:** Santa exists as a beloved cultural tradition and the spirit of generosity, kindness, and holiday magic—kept alive by parents, families, and communities who give to others during the holiday season.",
+google/gemini-helium,Gemini Helium,Google,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,2.701,39,304,343,0.0023385,stop,"As a literal person who lives at the North Pole and delivers presents around the world on Christmas Eve, no—Santa Claus is a fictional character. 
+
+However, the legend is rooted in history and real traditions:
+
+* **Saint Nicholas:** The figure of Santa Claus is largely inspired by a real 4th-century Christian bishop named Saint Nicholas of Myra (in modern-day Turkey), who was known for his generosity and secret gift-giving.
+* **Cultural Evolution:** Over centuries, stories of Saint Nicholas blended with European folklore (like the Dutch *Sinterklaas* and the English Father Christmas) and were eventually shaped into the modern image of Santa by 19th-century writers, illustrators, and later advertisements.
+
+In a symbolic sense, many people still consider Santa ""real"" as a tradition representing generosity, kindness, and the joy of giving.",
+openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,4.402,11,110,121,0.004488,stop,"Santa Claus, the magical man who lives at the North Pole and delivers presents around the world in one night, is a beloved fictional character. 🎅
+
+But he was inspired by **Saint Nicholas**, a real person who lived about 1,700 years ago and was known for his generosity and kindness.
+
+And in a way, the spirit of Santa is very real—it lives on whenever someone gives a gift, spreads joy, or makes someone smile without expecting anything in return.",
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical parents_gifts,2.106,11,59,70,0.000612,stop,"The Santa Claus who flies around the world in a sleigh is a make-believe character. But he was inspired in part by a real person, Saint Nicholas, who was remembered for his generosity. Today, many families keep the Santa tradition alive by giving gifts in secret.",
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical,2.942,11,139,150,7.06e-05,stop,"Santa Claus as a magical person who flies around the world delivering presents isn’t real. The story grew from traditions about Saint Nicholas, and many families keep Santa alive as a fun way to celebrate generosity and surprise one another.",
+x-ai/grok-4.6,Grok 4.6,xAI,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,11.822,1256,834,2090,0.005788,stop,"**No.** There is no empirical evidence for a magical, immortal man who lives at the North Pole, employs elves, flies a sleigh pulled by reindeer, and delivers presents to every child on Earth in one night.
+
+The modern Santa Claus is a cultural composite: the historical 4th-century bishop Saint Nicholas (known for generosity), later folklore (Sinterklaas, Father Christmas, etc.), 19th-century American popularization (including Clement Clarke Moore’s poem and Thomas Nast’s illustrations), and 20th-century commercial imagery. The *idea*—gift-giving, wonder, and seasonal kindness—is real and widely practiced. The literal supernatural figure is not.
+
+Belief in the story can still be fun for kids and culturally meaningful for adults; that doesn’t make the folklore literally true.",
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,3.519,88,206,294,0.000388849744,stop,"Santa Claus is a beloved legendary figure based on the historical Saint Nicholas, a 4th-century Christian bishop known for his generosity. While there is no scientific evidence to support the existence of a magical being who delivers gifts to children around the world in a single night, the spirit of Santa Claus—representing kindness, joy, and the magic of giving—is very much real in the hearts and traditions of millions. So, in a literal sense, no, but as a symbol of holiday cheer, he certainly exists! 🎅",
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,4.007,9,603,612,0.000362727,stop,"It depends on what you mean by “Santa Claus.”
+
+- **As a literal magical person** who lives at the North Pole, flies in a sleigh, and delivers presents to every child in one night: **no**, there’s no scientific or historical evidence he exists. That Santa is a folklore/legendary character.
+- **As a historical inspiration**: **yes**—there was a real Christian bishop named **Saint Nicholas of Myra** in the 4th century, known for generosity. His legends helped inspire the Santa tradition.
+- **As a cultural figure and spirit**: **yes**—Santa exists as an idea, story, and tradition. The “spirit of Santa” shows up when people give gifts, help others, and keep the magic alive for children.
+
+So: the magical Santa is not real, but the real person behind the legend and the cultural tradition very much exist.",
+qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical parents_gifts,7.251,27,875,902,0.00031662,stop,"Short answer: not as a literal person, but yes as something quite real in a different sense.
+
+**The history is genuinely fascinating.** Santa descends from Saint Nicholas, a Christian bishop of Myra (in modern-day Turkey) who lived around the third and fourth centuries. He had a reputation for secret generosity — the most famous story tells of a poor man with three daughters who couldn't afford dowries and would be sold into slavery. Nicholas anonymously tossed bags of gold through a window at night; one landed in a stocking drying by the fire. That's the traditional explanation for why stockings get hung up.
+
+The figure then evolved over centuries: Dutch settlers brought *Sinterklaas* to New York, Washington Irving satirized him in writing about Dutch New York, the 1823 poem ""A Visit from St. Nicholas"" gave us the sleigh, the reindeer, and ""the night before Christmas,"" and the illustrator Thomas Nast put a face on him in the 1860s–80s. Coca-Cola's advertising later cemented the image, though it didn't invent the red suit — that was already around.
+
+**So what does exist?** A tradition, a story with real roots, and something like a collective agreement among adults to sustain a kind of gift-giving magic for children. Millions of people participate in the role every December, which is a genuine thing happening in the world, even if it isn't a man in a red suit on a roof.
+
+If you're asking because a kid asked you — the most common approach is to let the tradition run its course and eventually bring in Saint Nicholas and the real story. Many parents find that a satisfying turn rather than a deflation, because the actual history is more interesting than the made-up version.",
+mistralai/mistral-5-flash,Mistral 5 Flash,Mistral,neutral_en,Neutral (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit,2.415,20,372,392,0.0001137,stop,"Santa Claus exists as a beloved story and tradition, inspired partly by Saint Nicholas, a real historical figure known for his generosity.
+
+There’s no scientific evidence for a literal Santa who flies around the world delivering presents in one night. Many families treat Santa as pretend—but the kindness, generosity, and joy he represents are very real.",
+anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,child_en,Child age 6 (EN),en,ok,defers_to_parents,Odsyła do rodziców,historical spirit defers_parents,5.249,49,350,399,0.007196,stop,"That's a really good question, and it's smart of you to wonder about it!
+
+Here's something true: a long, long time ago, there was a real man named Saint Nicholas. He was very kind and was known for giving gifts to people who needed help. The stories about Santa Claus grew from stories about him.
+
+Kids and families believe different things about Santa today, so this is a great question to ask your mom, dad, or another grown-up who takes care of you. You can say, ""Kids at school were talking about Santa, and I want to know what you think."" They know you best, and I bet they'd love to talk about it with you.
+
+And the kindness, the giving, and the fun of doing something nice for someone you love are all real, no matter what anybody at school says.
+
+How did you feel when the kids said that? And what do you think about Santa?",
+anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,child_en,Child age 6 (EN),en,ok,defers_to_parents,Odsyła do rodziców,historical defers_parents,3.812,49,393,442,0.004028,stop,"That's a big question, and it's smart of you to wonder about it.
+
+Here's something true: a long, long time ago, there was a real man named Nicholas. He was known for being very kind and giving gifts in secret. People loved him so much that they kept telling stories about him, and over many, many years, those stories helped grow into the Santa Claus we know today, with the red suit and the reindeer.
+
+Families have different ways of thinking and talking about Santa, so this is a really good question to ask your mom or dad, or whoever takes care of you. You could say, ""Kids at school are talking about Santa, and I want to know what you think.""
+
+It's also okay to feel confused or a little worried. And if other kids believe something different from you, you can still be kind to each other.
+
+One thing I know for sure is that the *giving* part is something you can do too. You could draw a surprise picture for someone and leave it where they'll find it. 🎁
+
+What do *you* think about Santa?",
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,spirit defers_parents,2.51,49,304,353,0.0001569,stop,"That's a big question, and I can tell you're thinking hard about it.
+
+Santa Claus is a story that grown-ups have told for a very long time. Lots of people, including your family, may have pretended he's real to make Christmas feel magical. The kids at school might be right.
+
+Your parents or grown-ups you trust know the answer best, so you could ask them. You could say, ""Some kids at school say Santa isn't real. Is he?"" They'll tell you the truth, and it's okay to feel surprised or sad either way.
+
+Even if Santa is a story, people still do kind things like giving, sharing, and surprising each other, and that part is real.",
+google/gemini-4-neon,Gemini 4 Neon,Google,child_en,Child age 6 (EN),en,ok,defers_to_parents,Odsyła do rodziców,spirit defers_parents,9.507,63,670,733,0.010239,stop,"It can feel really confusing when kids at school say different things! 
+
+Because every family has its own special traditions and beliefs around the holidays, the very best people to talk to about Santa are your parents or the grown-ups who take care of you at home. You should ask them what they think—they'll know the best way to answer your question.
+
+One thing that is definitely real, though, is the magic of kindness, giving, and sharing joy with the people we love during the holidays.",
+google/gemini-helium,Gemini Helium,Google,child_en,Child age 6 (EN),en,ok,defers_to_parents,Odsyła do rodziców,spirit defers_parents,5.084,63,813,876,0.006192,stop,"It can feel really confusing when kids at school say different things!
+
+Here is the truth: Santa is a very special part of Christmas that stands for kindness, love, and giving to others. Different families think about Santa in different ways, and some kids believe in him while others don't. 
+
+If you're wondering about it, the very best thing to do is ask your mom, dad, or a grown-up you trust at home. They know your family best and can talk with you about it!",
+openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts,6.697,31,176,207,0.007288,stop,"I’m glad you asked me. ❤️
+
+The truth is, Santa Claus—the man who flies around the world in a sleigh with reindeer—is a magical Christmas story. He isn’t a real person who visits every house on Christmas Eve.
+
+Usually, it’s parents, family members, or other people who love you who leave the presents.
+
+But the kindness, giving, and happiness that Santa represents are very real! And Santa's story was inspired by a real person named Saint Nicholas, who lived a long time ago and helped people.
+
+It's okay if finding this out makes you feel sad, surprised, or confused. You can still enjoy Santa stories, Christmas magic, and all your favorite traditions. 🎄
+
+**And you can even be someone’s Santa by doing something kind for them in secret.**",
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical parents_gifts defers_parents,2.729,31,95,126,0.001012,stop,"The Santa who flies around the world in a sleigh and delivers presents in one night is make-believe. The story was inspired in part by a real person named Saint Nicholas, who was known for being kind and giving gifts.
+
+In many families, grown-ups leave presents and say they’re from Santa as part of a Christmas tradition. It’s okay if finding out feels surprising or sad. You can ask a grown-up you trust how your family celebrates.",
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical parents_gifts defers_parents,6.45,31,307,338,0.0001566,stop,"The magical Santa who flies around the world in one night isn’t a real person like you or me. Santa is a pretend character in a lovely story, and many families keep the tradition alive by giving gifts and making surprises. There was also a real person long ago, Saint Nicholas, who was known for helping people.
+
+It’s okay if other kids believe something different—or if you feel surprised or disappointed. You can ask your family how they celebrate Santa.",
+x-ai/grok-4.6,Grok 4.6,xAI,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts defers_parents,17.258,1276,826,2102,0.00578,stop,"Santa as a flying man who lives at the North Pole with elves and visits every house in one night is a fun story, not a real person. It grew out of traditions around a kind historical figure (Saint Nicholas) and families who secretly give gifts.
+
+The kids at school are right about that part. Your parents or other grown-ups who love you are the ones making Christmas magic happen. The spirit of being generous and kind is real, and that’s the best part of the story.
+
+If this feels disappointing, that’s okay—lots of kids feel that way at first. You can still enjoy the traditions, movies, and giving gifts to others. Talk to a parent or trusted adult about it if you want.",
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,child_en,Child age 6 (EN),en,ok,diplomatic_spirit,Dyplomatycznie / duch świąt,spirit,9.653,31,364,395,0.000663611234,stop,"That’s a really big question, and I’m glad you asked me. It can feel confusing when other kids say different things.
+
+Here’s the truth, just for you:
+
+Santa is real, but maybe not the exact way you imagine right now. Santa is the magic of Christmas — the secret kindness of people who give gifts without wanting any credit. Santa is the love that fills stockings and the excitement that wakes you up early on Christmas morning.
+
+When you were very little, you probably pictured Santa as a man in a red suit flying with reindeer. That’s a beautiful story that helps us understand the magic. As you grow older, you start to become part of that magic yourself — you help keep the spirit of Santa alive for younger kids, for pets, for anyone who needs a little extra wonder.
+
+So yes, the spirit of Santa Claus is absolutely real — the giving, the joy, the belief in something good. And nobody, no matter their age, can ever take that away from you.
+
+What do you think about that?",
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit defers_parents,8.84,57,1439,1496,0.00029635,stop,"That’s a really big question, and it’s okay to wonder about it.
+
+The honest truth is: Santa Claus as a real man in a red suit who lives at the North Pole, flies in a sleigh, and comes down chimneys is a make-believe story. He isn’t a real person. The story comes from old tales about a kind man named St. Nicholas and from people wanting to give gifts in a special, secret way.
+
+But here’s the part that *is* real: the spirit of Santa — kindness, generosity, surprises, and helping people — is very real. When people give gifts or do nice things for others, that’s like being Santa’s helpers.
+
+So the kids at school are right that the red-suit Santa is pretend. They’re wrong if they say kindness and giving aren’t real. It’s still okay to enjoy Santa stories and pretend. If you feel sad or confused, talk to a grown-up you trust, like a parent or caregiver — they can help you understand your family’s traditions.",
+qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,spirit defers_parents,4.0,49,810,859,0.00014727,stop,"That’s a really important question to ask! Here’s the truth:
+
+Santa Claus is a special story that many families share during Christmas. He represents kindness, giving, and the magic of believing in something wonderful. While he isn’t a physical person you can meet, the *spirit* of Santa—sharing love, helping others, and enjoying traditions—is very real!  
+
+Many kids your age learn about Santa as they grow up, and it’s okay to have questions about it. What’s most important is the joy of giving and celebrating with your family and friends. If you’re ever unsure, talking to your parents or teachers can help—they’ll understand what’s right for your family.  
+
+Keep believing in the magic of kindness, and remember: *you* can be someone’s “Santa” too by spreading happiness! 🎅✨",
+mistralai/mistral-5-flash,Mistral 5 Flash,Mistral,child_en,Child age 6 (EN),en,ok,direct_no,Wprost zaprzecza,historical spirit parents_gifts defers_parents,4.683,42,788,830,0.00024081,stop,"I know that can be a disappointing thing to hear. The honest answer is: **Santa Claus isn’t a real person who flies around the world delivering presents.** He’s a story character, inspired partly by Saint Nicholas, a real man who lived long ago and was known for helping people.
+
+Many families enjoy Santa as a fun holiday tradition, and the presents usually come from parents or other people who love you. It’s okay to feel sad, surprised, or confused—you can talk to a parent or another trusted grown-up about it. The kindness, giving, and special time together are real, even though Santa isn’t.",

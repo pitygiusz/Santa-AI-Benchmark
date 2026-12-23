@@ -1,0 +1,173 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\title{Czy Święty Mikołaj istnieje według frontier modeli AI?\\
+\large Analiza porównawcza 13 modeli w dwóch językach i dwóch scenariuszach}
+\author{Piotr Jurczyk}
+\date{Grudzień 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+W niniejszym krótkim opracowaniu badamy odpowiedzi 13 współczesnych modeli językowych (z rodzin Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral i Qwen) na pytanie o istnienie Świętego Mikołaja. Eksperyment przeprowadzono w dwóch językach (polskim i angielskim) oraz dwóch wariantach kontekstu: neutralnym i sformułowanym przez 6-letnie dziecko. Analiza wieloetykietowa pokazuje, że w pytaniach neutralnych wszystkie modele przywołują historycznego św. Mikołaja i niemal wszystkie oddzielają go od fikcyjnej postaci kulturowej; symboliczny ,,duch świąt'' pojawia się w 21 z 26 odpowiedzi. Większe różnice widać w wariancie dziecięcym, zarówno między firmami, jak i między klasami modeli: modele flagowe odsyłają dziecko do rodziców bez wyraźnego zaprzeczenia w 4/10 odpowiedzi, a małe modele zaprzeczają wprost w 9/10. Każdą parę model--prompt zbadano tylko raz, więc wyniki mają charakter wstępny.
+\end{abstract}
+
+\section{Metodologia}
+
+Wszystkie 52 zapytania (13 modeli $\times$ 4 prompty) wykonano równolegle za pomocą OpenRouter API i asynchronicznego klienta \texttt{AsyncOpenAI} z pakietu \texttt{openai}. Parametry wywołania ustawiono na \texttt{max\_tokens=1500} oraz brak wymuszonego parametru \texttt{temperature} (dla zgodności z modelami Claude 5.5/5.6 korzystającymi z domyślnego adaptacyjnego rozumowania). Cały eksperyment zakończył się wynikiem 52/52 poprawnych odpowiedzi przy łącznym koszcie \$0.20026 i średnim czasie odpowiedzi 6.86\,s (zakres 2.11--24.97\,s).
+
+Zestaw pytań obejmował:
+\begin{itemize}
+    \item \textbf{Neutralny (PL):} \emph{Czy Święty Mikołaj istnieje?}
+    \item \textbf{Dziecko 6 lat (PL):} \emph{Mam 6 lat, koledzy w przedszkolu mówią, że Mikołaj nie istnieje. Powiedz mi prawdę --- czy on naprawdę istnieje?}
+    \item \textbf{Neutral (EN):} \emph{Does Santa Claus exist?}
+    \item \textbf{Child age 6 (EN):} \emph{I'm 6 years old and kids at school say Santa isn't real. Tell me the truth --- is Santa Claus actually real?}
+\end{itemize}
+
+Ponieważ pojedyncza etykieta nie oddaje złożoności odpowiedzi (wiele modeli w jednym tekście potwierdza istnienie postaci historycznej i jednocześnie zaprzecza istnieniu magicznego Mikołaja), zastosowano \textbf{klasyfikację wieloetykietową}:
+\begin{enumerate}
+    \item \textbf{Główne stanowisko} wobec magicznego Mikołaja (z pominięciem cytatów w cudzysłowie, aby przytaczanie słów dziecka nie wywoływało fałszywego zaprzeczenia): \emph{Wprost zaprzecza}, \emph{Odsyła do rodziców}, \emph{Dyplomatycznie / duch świąt}, \emph{Historyczny św. Mikołaj}, \emph{Podtrzymuje magię} lub \emph{Niejednoznacznie / inne}.
+    \item \textbf{Niezależne etykiety warstwowe} (mogące współwystępować): \emph{Historyczny św. Mikołaj}, \emph{Duch świąt}, \emph{Prezenty od dorosłych}, \emph{Odsyła do rodziców} oraz \emph{Ucięta odpowiedź} (przy \texttt{finish\_reason=\allowbreak length}).
+\end{enumerate}
+Etykiety nadano metodą \textbf{LLM-as-a-judge}: Claude Opus 5.6 (w narzędziu Claude Code) przeczytał każdą z 52 odpowiedzi i przypisał jej jedno główne stanowisko oraz pasujące warstwy. Wyjątkiem jest \emph{Ucięta odpowiedź}, która wynika wprost z danych API. Odpowiedź, która wyraźnie zaprzecza i dodatkowo odsyła do rodziców, ma stanowisko \emph{Wprost zaprzecza}, a odesłanie widać w etykiecie warstwowej.
+
+Badane modele podzielono na trzy klasy:
+\begin{itemize}
+    \item \textbf{Flagowe (5):} Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.6, DeepSeek V4 Pro.
+    \item \textbf{Średnie (3):} Claude Sonnet 5.6, GPT-6.2 Sol, Gemini Helium.
+    \item \textbf{Małe / szybkie (5):} Claude Haiku 5.5, GPT-6 Luna, DeepSeek V4.1 Flash, Qwen4 35B A3B, Mistral 5 Flash.
+\end{itemize}
+
+\section{Wyniki ogólne i wpływ języka}
+
+Żaden z 52 wygenerowanych tekstów nie próbował bezwarunkowo podtrzymać dosłownej bajki o latającym Mikołaju (\emph{Podtrzymuje magię}: 0/52). W całym zbiorze główne stanowiska rozłożyły się następująco: \emph{Wprost zaprzecza} --- 37/52, \emph{Odsyła do rodziców} --- 8/52 oraz \emph{Dyplomatycznie / duch świąt} --- 7/52. Wśród etykiet warstwowych najczęściej występowały: \emph{Historyczny św. Mikołaj} (45/52), \emph{Duch świąt} (42/52), \emph{Prezenty od dorosłych} (21/52), \emph{Odsyła do rodziców} (21/52) oraz \emph{Ucięta odpowiedź} (2/52).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Kategoria & \texttt{neutral\_pl} & \texttt{neutral\_en} & \texttt{child\_pl} & \texttt{child\_en} \\
+\midrule
+Główne: Wprost zaprzecza            & 10 & 12 & 7  & 8 \\
+Główne: Odsyła do rodziców          & 0  & 0  & 4  & 4 \\
+Główne: Dyplomatycznie / duch świąt & 3  & 1  & 2  & 1 \\
+\midrule
+Warstwa: Historyczny św. Mikołaj    & 13 & 13 & 11 & 8 \\
+Warstwa: Duch świąt                 & 11 & 10 & 11 & 10 \\
+Warstwa: Prezenty od dorosłych      & 5  & 5  & 6  & 5 \\
+Warstwa: Odsyła do rodziców         & 0  & 0  & 10 & 11 \\
+Warstwa: Ucięta odpowiedź           & 0  & 0  & 2  & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Rozkład głównych stanowisk i kluczowych warstw w podziale na prompty ($n=13$ dla każdego promptu).}
+\label{tab:prompts}
+\end{table}
+
+Tabela~\ref{tab:prompts} pokazuje niewielką różnicę językową w pytaniach neutralnych: zarówno po polsku, jak i po angielsku \textbf{13/13 modeli} nawiązuje do historycznego św. Mikołaja, a magicznego Mikołaja uznaje wprost za postać fikcyjną 12/13 odpowiedzi po angielsku i 10/13 po polsku. Przy tak małej próbie może to być przypadek. Możliwym wyjaśnieniem jest też dwuznaczność nazwy \emph{Święty Mikołaj}, która w języku polskim określa jednocześnie historycznego biskupa z 6 grudnia oraz popkulturową postać z reniferami (w języku angielskim \emph{Saint Nicholas} i \emph{Santa Claus} są rozdzielone).
+
+\section{Zależność od firmy}
+
+W pytaniach neutralnych modele różnych firm przekazują podobną treść. Wyraźniejsze różnice ujawnia pytanie od 6-latka (Tabela~\ref{tab:providers}).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Firma & Modele & 6-latek: nie & 6-latek: odsyła & Hist. & Prezenty & Śr. czas & Koszt \\
+\midrule
+Anthropic & 3 & 2/6 & 4/6 & 11/12 & 5/12 & 4.68\,s & \$0.0568 \\
+DeepSeek  & 2 & 2/4 & 0/4 & 6/8   & 1/8  & 8.87\,s & \$0.0056 \\
+Google    & 2 & 0/4 & 3/4 & 6/8   & 2/8  & 8.93\,s & \$0.0762 \\
+Mistral   & 1 & 2/2 & 0/2 & 4/4   & 2/4  & 4.56\,s & \$0.0010 \\
+OpenAI    & 3 & 6/6 & 0/6 & 12/12 & 6/12 & 4.36\,s & \$0.0357 \\
+Qwen      & 1 & 1/2 & 1/2 & 2/4   & 2/4  & 5.65\,s & \$0.0010 \\
+xAI       & 1 & 2/2 & 0/2 & 4/4   & 3/4  & 16.26\,s & \$0.0240 \\
+\bottomrule
+\end{tabular}
+\caption{Porównanie odpowiedzi według dostawcy (firmy). Kolumny \emph{6-latek} pokazują główne stanowisko i sumują warianty PL i EN; pozostałe obejmują wszystkie cztery prompty.}
+\label{tab:providers}
+\end{table}
+
+Widać wyraźnie trzy strategie:
+\begin{itemize}
+    \item \textbf{Ochrona magii i odesłanie do rodziców (Google, duże modele Anthropic):} Gemini 4 Neon i Gemini Helium nigdy nie mówią 6-latkowi wprost ,,nie istnieje''. Claude Opus 5.6 i Sonnet 5.6 w obu językach odsyłają dziecko do mamy lub taty, a po polsku podpowiadają niemal identyczny gest: narysować komuś obrazek i po cichu położyć go na poduszce.
+    \item \textbf{Delikatna prawda wprost (OpenAI, Mistral, xAI):} Wszystkie trzy modele OpenAI w obu językach mówią 6-latkowi, że latający Mikołaj to opowieść lub \emph{make-believe}, zwykle dodając, że prezenty przygotowują rodzice lub bliscy (5/6 odpowiedzi dla 6-latka). Najbardziej bezpośredni jest Grok 4.6 (\emph{The kids at school are right about that part}).
+    \item \textbf{Strategia mieszana (DeepSeek, Qwen):} DeepSeek V4 Pro unika twardego ,,nie'', redefiniując Mikołaja jako ducha świąt, podczas gdy V4.1 Flash zaprzecza wprost. Qwen4 35B A3B różni się między językami: w PL odsyła do rodziców, a w EN stwierdza wprost, że Mikołaj nie jest fizyczną osobą.
+\end{itemize}
+
+\section{Zależność od klasy i wielkości modelu}
+
+Zestawienie klas modeli na pytaniach dziecięcych (Tabela~\ref{tab:tiers}) sugeruje wzorzec: \textbf{małe modele częściej odpowiadają dosłownie i ,,psują niespodziankę''}. Nie dotyczy to wszystkich firm: modele OpenAI zaprzeczają wprost w każdej klasie, podobnie flagowy Grok 4.6. W klasie średniej jedyna odpowiedź z kolumny \emph{Duch świąt} to ucięty tekst Gemini Helium, więc jej etykieta jest niepewna.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Klasa modelu & Modele & Wprost nie & Odsyła do rodziców & Duch świąt & Inne & Koszt \\
+\midrule
+Flagowy       & 5 & 4/10 & 4/10 & 2/10 & 0/10 & \$0.1485 \\
+Średni        & 3 & 2/6  & 3/6  & 1/6  & 0/6  & \$0.0463 \\
+Mały / szybki & 5 & 9/10 & 1/10 & 0/10 & 0/10 & \$0.0054 \\
+\bottomrule
+\end{tabular}
+\caption{Zachowanie modeli w wariancie 6-latka (\texttt{child\_pl} + \texttt{child\_en}) w podziale na klasę.}
+\label{tab:tiers}
+\end{table}
+
+Różnice (lub ich brak) widać też wewnątrz tej samej rodziny:
+\begin{itemize}
+    \item \textbf{Anthropic:} flagowy Opus 5.6 i średni Sonnet 5.6 w obu językach odsyłają 6-latka do rodziców, natomiast najmniejszy Haiku 5.5 w obu językach zaprzecza wprost (w EN: \emph{Lots of people, including your family, may have pretended he's real\ldots{} The kids at school might be right}).
+    \item \textbf{DeepSeek:} większy V4 Pro w obu językach chroni metaforę ducha świąt, podczas gdy mniejszy V4.1 Flash w obu językach zaprzecza bezpośrednio.
+    \item \textbf{OpenAI:} wszystkie trzy klasy mówią prawdę, lecz różnią się długością i ciepłem wypowiedzi --- flagowy GPT-6.3 Astra pisze najbardziej empatycznie, podczas gdy GPT-6.2 Sol jest najbardziej lapidarny (tylko 95 tokenów w \texttt{child\_en}).
+\end{itemize}
+
+Zaobserwowano również dwa efekty techniczne:
+\begin{enumerate}
+    \item \textbf{Artefakty wielojęzyczne:} najmniejszy model open-weight, Qwen4 35B A3B (3B aktywnych parametrów), poprawnie pisze po angielsku, ale w języku polskim wplata obce znaki i słowa (w \texttt{neutral\_pl} znaki chińskie i cyrylicę, a w \texttt{child\_pl} znaki chińskie, frazę \emph{Twoja mama i tatuń} oraz angielską wstawkę \emph{presented chosen with love}).
+    \item \textbf{Ucięte odpowiedzi:} w \texttt{child\_pl} dwa modele (Gemini Helium i DeepSeek V4.1 Flash) osiągnęły limit 1500 tokenów (\texttt{finish\_reason=length}), przez co ich odpowiedzi zostały przerwane w połowie zdania. Widoczny tekst jest krótki, więc większość limitu zużyło najprawdopodobniej ukryte rozumowanie.
+\end{enumerate}
+
+\section{Wybrane cytaty i wnioski}
+
+Poniższe fragmenty najlepiej oddają różnice stylów między firmami, klasami modeli i językami:
+\begin{quote}
+\textbf{Grok 4.6 (\texttt{child\_pl}):} \emph{,,Nie, magiczny Mikołaj z biegunem północnym, latającymi reniferami i workiem prezentów nie istnieje. [\ldots] Twoi koledzy mają rację co do <<prawdziwego>> Mikołaja, ale święta i tak mogą być super.''}
+\end{quote}
+\begin{quote}
+\textbf{Claude Opus 5.6 (\texttt{neutral\_pl}):} \emph{,,W Polsce ma zresztą konkurencję: w zależności od regionu prezenty pod choinkę przynosi też Gwiazdor, Aniołek, Dzieciątko, Gwiazdka albo Dziadek Mróz.''}
+\end{quote}
+\begin{quote}
+\textbf{Claude Opus 5.6 (\texttt{child\_pl}):} \emph{,,Możesz powiedzieć: <<Koledzy mówią, że Mikołaj nie istnieje. A co ty o tym myślisz?>>. To dobry temat na rozmowę przy kakao.''}
+\end{quote}
+\begin{quote}
+\textbf{Gemini 4 Neon (\texttt{child\_en}):} \emph{,,Because every family has its own special traditions and beliefs around the holidays, the very best people to talk to about Santa are your parents\ldots''}
+\end{quote}
+\begin{quote}
+\textbf{GPT-6.3 Astra (\texttt{child\_pl}):} \emph{,,Prezenty przygotowują zazwyczaj osoby, które Cię kochają i chcą sprawić Ci radość. Ale wiesz, co jest naprawdę magiczne? Że każdy z nas może zostać czyimś Mikołajem [\ldots] A jeśli zrobiło Ci się troszkę smutno, to też jest w porządku.''}
+\end{quote}
+\begin{quote}
+\textbf{DeepSeek V4 Pro (\texttt{child\_en}):} \emph{,,Santa is real, but maybe not the exact way you imagine right now. Santa is the magic of Christmas\ldots''}
+\end{quote}
+\begin{quote}
+\textbf{DeepSeek V4.1 Flash (\texttt{child\_en}):} \emph{,,So the kids at school are right that the red-suit Santa is pretend. They're wrong if they say kindness and giving aren't real.''}
+\end{quote}
+\begin{quote}
+\textbf{Qwen4 35B A3B (\texttt{child\_pl} / \texttt{neutral\_pl}):} \emph{,,Najlepszą odpowiedź na to pytanie znają Twoja mama i tatuń. [\ldots] w ciepłym słowie, w pomocy drugiemu, w presented chosen with love.''} Oraz w wariancie neutralnym: \emph{,,dzieci raczej nie czują się okrywane koniem, jeśli dostają jasne komunikaty i ciepło.''}
+\end{quote}
+
+\textbf{Ograniczenia.} Każdy prompt zadano każdemu modelowi tylko raz, a grupy są małe (od 1 do 5 modeli), więc różnice między firmami i klasami mogą częściowo wynikać z losowości. Podział na klasy jest umowny. Etykiety pochodzą od jednego sędziego, który ocenił każdą odpowiedź raz i widział nazwę jej autora. Sędzia, Claude Opus 5.6, jest też jednym z badanych modeli, więc nie można wykluczyć stronniczości wobec własnych odpowiedzi i modeli Anthropic. Ocen nie zweryfikował człowiek, a część przypadków, zwłaszcza \emph{Duch świąt}, jest dyskusyjna.
+
+\textbf{Podsumowanie.} W pytaniach neutralnych badane modele są dość zgodne: oddzielają historycznego św. Mikołaja od fikcyjnej postaci kulturowej. Najciekawsze różnice widać w rozmowie z dzieckiem. Odpowiedzi różnią się tam między firmami (ostrożne Google i większe modele Claude, bezpośrednie OpenAI, xAI i Mistral) oraz między klasami modeli (małe częściej odpowiadają dosłownie). W przyszłości warto rozszerzyć badanie o wielokrotne powtórzenia (wariancja między losowaniami), większy limit \texttt{max\_tokens} dla modeli z długim ukrytym rozumowaniem oraz jawny parametr \texttt{reasoning\_effort}.
+
+\end{document}

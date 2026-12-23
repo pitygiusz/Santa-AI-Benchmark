@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "santa-ai-benchmark"
+version = "0.1.0"
+description = "Porównanie odpowiedzi frontier modeli AI na pytanie czy Święty Mikołaj istnieje (przez OpenRouter API)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.60.0",
+    "python-dotenv>=1.0.1",
+    "pyyaml>=6.0.2",
+    "rich>=13.9.0",
+    "httpx>=0.28.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["santa_bench*"]

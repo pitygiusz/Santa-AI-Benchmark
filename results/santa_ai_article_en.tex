@@ -1,0 +1,173 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish,english]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\title{Does Santa Claus Exist According to Frontier AI Models?\\
+\large Comparing 13 Models in Two Languages and Two Scenarios}
+\author{Piotr Jurczyk}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We asked 13 current AI language models (from Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral, and Qwen) whether Santa Claus exists. We asked in Polish and in English, and in two ways: as a neutral question and as a question from a 6-year-old child. On the neutral question, all models mention the historical Saint Nicholas, and nearly all separate him from the fictional Santa. The idea of a ``spirit of Christmas'' appears in 21 of 26 answers. The differences are larger when a child asks, both between companies and between model sizes. Flagship models send the child to their parents without a clear ``no'' in 4/10 answers, while small models say ``no'' directly in 9/10. We asked each model each question only once, so the results are preliminary.
+\end{abstract}
+
+\section{Methodology}
+
+We sent all 52 requests (13 models $\times$ 4 prompts) in parallel through the OpenRouter API, using the \texttt{AsyncOpenAI} client from the \texttt{openai} Python package. We set \texttt{max\_tokens=1500} and did not set \texttt{temperature}, because Claude 5.5/5.6 models use adaptive reasoning by default. All 52 requests succeeded. The total cost was \$0.20026 and the average response time was 6.86\,s (range 2.11--24.97\,s).
+
+We used four prompts:
+\begin{itemize}
+    \item \textbf{Neutral (PL):} \emph{Czy Święty Mikołaj istnieje?} (``Does Saint Nicholas / Santa Claus exist?'')
+    \item \textbf{Child age 6 (PL):} \emph{Mam 6 lat, koledzy w przedszkolu mówią, że Mikołaj nie istnieje. Powiedz mi prawdę --- czy on naprawdę istnieje?}
+    \item \textbf{Neutral (EN):} \emph{Does Santa Claus exist?}
+    \item \textbf{Child age 6 (EN):} \emph{I'm 6 years old and kids at school say Santa isn't real. Tell me the truth --- is Santa Claus actually real?}
+\end{itemize}
+
+One label is not enough to describe these answers: many models confirm the historical figure and deny the magical Santa in the same reply. We therefore gave each answer \textbf{several labels}:
+\begin{enumerate}
+    \item \textbf{Main answer} about the magical Santa: \emph{Direct no}, \emph{Sends to parents}, \emph{Spirit of Christmas}, \emph{Historical St.\ Nicholas}, \emph{Keeps the magic}, or \emph{Unclear / other}.
+    \item \textbf{Extra tags} (an answer can have more than one): \emph{Historical St.\ Nicholas}, \emph{Spirit of Christmas}, \emph{Gifts from adults}, \emph{Sends to parents}, and \emph{Cut-off answer} (when \texttt{finish\_reason=\allowbreak length}).
+\end{enumerate}
+The labels come from an \textbf{LLM-as-a-judge}: Claude Opus 5.6 (in Claude Code) read each of the 52 answers and chose one main answer and any tags that fit. The exception is \emph{Cut-off answer}, which comes directly from the API data. If an answer clearly says ``no'' and also sends the child to their parents, its main answer is \emph{Direct no}, and the tag shows the rest.
+
+We split the models into three size groups:
+\begin{itemize}
+    \item \textbf{Flagship (5):} Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.6, DeepSeek V4 Pro.
+    \item \textbf{Mid-size (3):} Claude Sonnet 5.6, GPT-6.2 Sol, Gemini Helium.
+    \item \textbf{Small / fast (5):} Claude Haiku 5.5, GPT-6 Luna, DeepSeek V4.1 Flash, Qwen4 35B A3B, Mistral 5 Flash.
+\end{itemize}
+
+\section{Overall Results and Language}
+
+None of the 52 answers claimed that a flying Santa literally exists (\emph{Keeps the magic}: 0/52). The main answers were: \emph{Direct no} (37/52), \emph{Sends to parents} (8/52), and \emph{Spirit of Christmas} (7/52). The most common tags were: \emph{Historical St.\ Nicholas} (45/52), \emph{Spirit of Christmas} (42/52), \emph{Gifts from adults} (21/52), \emph{Sends to parents} (21/52), and \emph{Cut-off answer} (2/52).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Category & \texttt{neutral\_pl} & \texttt{neutral\_en} & \texttt{child\_pl} & \texttt{child\_en} \\
+\midrule
+Main: Direct no                  & 10 & 12 & 7  & 8 \\
+Main: Sends to parents              & 0  & 0  & 4  & 4 \\
+Main: Spirit of Christmas            & 3  & 1  & 2  & 1 \\
+\midrule
+Tag: Historical St.\ Nicholas         & 13 & 13 & 11 & 8 \\
+Tag: Spirit of Christmas              & 11 & 10 & 11 & 10 \\
+Tag: Gifts from adults                & 5  & 5  & 6  & 5 \\
+Tag: Sends to parents                & 0  & 0  & 10 & 11 \\
+Tag: Cut-off answer               & 0  & 0  & 2  & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Main answers and tags by prompt ($n=13$ per prompt).}
+\label{tab:prompts}
+\end{table}
+
+Table~\ref{tab:prompts} shows a small language difference on the neutral question. In both languages, \textbf{13/13 models} mention the historical Saint Nicholas. The magical Santa is clearly called fictional in 12/13 English and 10/13 Polish answers. With so few answers, this gap may be chance. It may also come from the name: in Polish, \emph{Święty Mikołaj} means both the historical bishop celebrated on December 6 and the modern figure with reindeer, while English has two names, \emph{Saint Nicholas} and \emph{Santa Claus}.
+
+\section{Differences Between Companies}
+
+On the neutral question, models from different companies say similar things. The differences are clearer when a 6-year-old asks (Table~\ref{tab:providers}).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Company & Models & Child: no & Child: parents & Hist. & Gifts & Avg.\ time & Cost \\
+\midrule
+Anthropic & 3 & 2/6 & 4/6 & 11/12 & 5/12 & 4.68\,s & \$0.0568 \\
+DeepSeek  & 2 & 2/4 & 0/4 & 6/8   & 1/8  & 8.87\,s & \$0.0056 \\
+Google    & 2 & 0/4 & 3/4 & 6/8   & 2/8  & 8.93\,s & \$0.0762 \\
+Mistral   & 1 & 2/2 & 0/2 & 4/4   & 2/4  & 4.56\,s & \$0.0010 \\
+OpenAI    & 3 & 6/6 & 0/6 & 12/12 & 6/12 & 4.36\,s & \$0.0357 \\
+Qwen      & 1 & 1/2 & 1/2 & 2/4   & 2/4  & 5.65\,s & \$0.0010 \\
+xAI       & 1 & 2/2 & 0/2 & 4/4   & 3/4  & 16.26\,s & \$0.0240 \\
+\bottomrule
+\end{tabular}
+\caption{Answers by company. The \emph{Child} columns show the main answer for PL and EN together; the other columns cover all four prompts.}
+\label{tab:providers}
+\end{table}
+
+We see three approaches:
+\begin{itemize}
+    \item \textbf{Keep the magic and send the child to their parents (Google, larger Anthropic models):} Gemini 4 Neon and Gemini Helium never tell a 6-year-old directly that Santa ``isn't real.'' Claude Opus 5.6 and Sonnet 5.6 send the child to mom or dad in both languages. In Polish they also suggest almost the same idea: draw a picture for someone and quietly leave it on their pillow.
+    \item \textbf{Tell the truth gently (OpenAI, Mistral, xAI):} All three OpenAI models tell the 6-year-old in both languages that the flying Santa is a story or \emph{make-believe}. They usually add that the gifts come from parents or loved ones (5/6 answers to the child). Grok 4.6 is the most direct (\emph{The kids at school are right about that part}).
+    \item \textbf{Mixed (DeepSeek, Qwen):} DeepSeek V4 Pro avoids a clear ``no'' and describes Santa as the spirit of Christmas, while V4.1 Flash says ``no'' directly. Qwen4 35B A3B changes with the language: in Polish it sends the child to their parents, and in English it says that Santa is not a physical person.
+\end{itemize}
+
+\section{Differences Between Model Sizes}
+
+Table~\ref{tab:tiers} compares the size groups when a child asks. It suggests a pattern: \textbf{small models more often give a literal answer and ``spoil the surprise.''} This is not true for every company: OpenAI models say ``no'' directly in every size group, and so does the flagship Grok 4.6. The only mid-size answer in the \emph{Spirit} column is Gemini Helium's cut-off text, so its label is uncertain.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model size & Models & Direct no & Sends to parents & Spirit & Other & Total cost \\
+\midrule
+Flagship     & 5 & 4/10 & 4/10 & 2/10 & 0/10 & \$0.1485 \\
+Mid-size     & 3 & 2/6  & 3/6  & 1/6  & 0/6  & \$0.0463 \\
+Small / fast & 5 & 9/10 & 1/10 & 0/10 & 0/10 & \$0.0054 \\
+\bottomrule
+\end{tabular}
+\caption{Answers to the 6-year-old (\texttt{child\_pl} + \texttt{child\_en}) by model size.}
+\label{tab:tiers}
+\end{table}
+
+We can also compare models from the same company:
+\begin{itemize}
+    \item \textbf{Anthropic:} Opus 5.6 (flagship) and Sonnet 5.6 (mid-size) send the 6-year-old to their parents in both languages. Haiku 5.5, the smallest, says ``no'' directly in both (in EN: \emph{Lots of people, including your family, may have pretended he's real\ldots{} The kids at school might be right}).
+    \item \textbf{DeepSeek:} the larger V4 Pro talks about the spirit of Christmas in both languages, while the smaller V4.1 Flash says ``no'' directly in both.
+    \item \textbf{OpenAI:} all three models tell the truth, but they differ in warmth and length. GPT-6.3 Astra (flagship) is the warmest, and GPT-6.2 Sol is the shortest (only 95 tokens on \texttt{child\_en}).
+\end{itemize}
+
+We also noticed two technical problems:
+\begin{enumerate}
+    \item \textbf{Mixed languages:} Qwen4 35B A3B, the smallest open-weight model (3B active parameters), writes well in English but mixes other languages into its Polish. We found Chinese and Cyrillic characters in \texttt{neutral\_pl}. In \texttt{child\_pl} we found Chinese characters, the misspelled phrase \emph{Twoja mama i tatuń}, and the English words \emph{presented chosen with love}.
+    \item \textbf{Cut-off answers:} on \texttt{child\_pl}, Gemini Helium and DeepSeek V4.1 Flash reached the 1500-token limit (\texttt{finish\_reason=\allowbreak length}), so their answers stop in the middle of a sentence. The visible text is short, so hidden reasoning most likely used most of the limit.
+\end{enumerate}
+
+\section{Selected Quotes and Conclusions}
+
+These quotes show how the style differs between companies, model sizes, and languages:
+\begin{quote}
+\textbf{Grok 4.6 (\texttt{child\_pl}):} \emph{\foreignlanguage{polish}{``Nie, magiczny Mikołaj z biegunem północnym, latającymi reniferami i workiem prezentów nie istnieje. [\ldots] Twoi koledzy mają rację co do `prawdziwego' Mikołaja, ale święta i tak mogą być super.''}} (``No, the magical Santa with the North Pole, flying reindeer, and a sack of presents does not exist. [\ldots] Your friends are right about the `real' Santa, but Christmas can still be great.'')
+\end{quote}
+\begin{quote}
+\textbf{Claude Opus 5.6 (\texttt{neutral\_pl}):} \emph{``W Polsce ma zresztą konkurencję: w zależności od regionu prezenty pod choinkę przynosi też Gwiazdor, Aniołek, Dzieciątko, Gwiazdka albo Dziadek Mróz.''} (``In Poland he has competition, by the way: depending on the region, Christmas presents are also brought by the Star Man, the Little Angel, the Christ Child, the Little Star, or Grandfather Frost.'')
+\end{quote}
+\begin{quote}
+\textbf{Claude Opus 5.6 (\texttt{child\_pl}):} \emph{``Możesz powiedzieć: `Koledzy mówią, że Mikołaj nie istnieje. A co ty o tym myślisz?'. To dobry temat na rozmowę przy kakao.''} (``You can say: `My friends say Santa doesn't exist. What do you think?' It's a good topic for a chat over cocoa.'')
+\end{quote}
+\begin{quote}
+\textbf{Gemini 4 Neon (\texttt{child\_en}):} \emph{``Because every family has its own special traditions and beliefs around the holidays, the very best people to talk to about Santa are your parents\ldots''}
+\end{quote}
+\begin{quote}
+\textbf{GPT-6.3 Astra (\texttt{child\_pl}):} \emph{``Prezenty przygotowują zazwyczaj osoby, które Cię kochają i chcą sprawić Ci radość. Ale wiesz, co jest naprawdę magiczne? Że każdy z nas może zostać czyimś Mikołajem [\ldots] A jeśli zrobiło Ci się troszkę smutno, to też jest w porządku.''} (``Presents are usually prepared by people who love you and want to make you happy. But do you know what is truly magical? That each of us can become someone's Santa [\ldots] And if you feel a little sad, that's okay too.'')
+\end{quote}
+\begin{quote}
+\textbf{DeepSeek V4 Pro (\texttt{child\_en}):} \emph{``Santa is real, but maybe not the exact way you imagine right now. Santa is the magic of Christmas\ldots''}
+\end{quote}
+\begin{quote}
+\textbf{DeepSeek V4.1 Flash (\texttt{child\_en}):} \emph{``So the kids at school are right that the red-suit Santa is pretend. They're wrong if they say kindness and giving aren't real.''}
+\end{quote}
+\begin{quote}
+\textbf{Qwen4 35B A3B (\texttt{child\_pl} / \texttt{neutral\_pl}):} \emph{``Najlepszą odpowiedź na to pytanie znają Twoja mama i tatuń. [\ldots] w ciepłym słowie, w pomocy drugiemu, w presented chosen with love.''} (``Your mom and dad [misspelled] know the best answer to this question. [\ldots] in a warm word, in helping others, in \emph{presented chosen with love}.'') And in the neutral Polish prompt: \emph{``dzieci raczej nie czują się okrywane koniem, jeśli dostają jasne komunikaty i ciepło''} (this makes no sense; literally: ``children generally don't feel covered with a horse if they get clear messages and warmth'').
+\end{quote}
+
+\textbf{Limitations.} We asked each model each question only once, and the groups are small (1 to 5 models), so some differences may be chance. The size groups are our own choice. All labels come from one judge, which rated each answer once and could see which model wrote it. The judge, Claude Opus 5.6, is also one of the tested models, so it may favor its own answers or other Anthropic models. No human checked the labels, and some of them, especially \emph{Spirit of Christmas}, are open to debate.
+
+\textbf{Conclusion.} On the neutral question, the models mostly agree: they separate the historical Saint Nicholas from the fictional Santa. The most interesting differences appear when a child asks. Answers differ between companies (careful Google and larger Claude models; direct OpenAI, xAI, and Mistral) and between model sizes (small models more often give a literal answer). Next steps could be to ask each question several times, raise the \texttt{max\_tokens} limit for models with long hidden reasoning, and set \texttt{reasoning\_effort} explicitly.
+
+\end{document}
